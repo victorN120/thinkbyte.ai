@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftTask - Contact</title>
+    <meta name="description" content="Get in touch with the SwiftTask team.">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">SwiftTask</div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="features.html" class="nav-link">Features</a>
+                    <a href="pricing.html" class="nav-link">Pricing</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-sun"></i>
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button id="mobileMenuToggle" class="mobile-menu-toggle" aria-label="Open menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <button class="btn-primary">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div id="mobileNav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <div class="logo">SwiftTask</div>
+            <button id="mobileNavClose" class="mobile-nav-close" aria-label="Close menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav-links">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="features.html" class="mobile-nav-link">Features</a>
+            <a href="pricing.html" class="mobile-nav-link">Pricing</a>
+            <a href="about.html" class="mobile-nav-link">About</a>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
+        </nav>
+        <div class="mobile-nav-actions">
+            <button class="btn-primary full-width">Get Started</button>
+        </div>
+    </div>
+
+    <section class="contact-hero">
+        <div class="container">
+            <h1 class="contact-hero-title">Get in touch</h1>
+            <p class="contact-hero-subtitle">Have questions? We'd love to hear from you. Send us a message and we'll
+                respond as soon as possible.</p>
+        </div>
+    </section>
+
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-layout">
+                
+                <div class="contact-info-cards">
+                    <div class="contact-info-card">
+                        <div class="contact-icon email">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p class="contact-description">Our friendly team is here to help.</p>
+                        <a href="mailto:hello@swifttask.com" class="contact-link">hello@swifttask.com</a>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon office">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Office</h3>
+                        <p class="contact-description">Come say hello at our office headquarters.</p>
+                        <p class="contact-address">100 Smith Street<br>Collingwood VIC 3066 AU</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon phone">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p class="contact-description">Mon-Fri from 8am to 5pm.</p>
+                        <a href="tel:+15550000000" class="contact-link">+1 (555) 000-0000</a>
+                    </div>
+                </div>
+
+            
+                <div class="contact-form-card">
+                    <h2>Send us a message</h2>
+                    <p class="form-subtitle">We'll get back to you within 24 hours.</p>
+                    <form class="contact-form-new" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First name</label>
+                                <input type="text" id="firstName" class="form-input" placeholder="First name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last name</label>
+                                <input type="text" id="lastName" class="form-input" placeholder="Last name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" class="form-input" placeholder="you@company.com"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-textarea" placeholder="Leave us a message..." rows="6"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="about.html" class="footer-link">About Us</a>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                    <a href="#privacy" class="footer-link">Privacy</a>
+                    <a href="#terms" class="footer-link">Terms</a>
+                </div>
+                <div class="footer-copyright">
+                    &copy; 2024 SwiftTask. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
